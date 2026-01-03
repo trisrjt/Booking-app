@@ -744,8 +744,8 @@ select.invalid {
     2px 2px 0px rgba(13, 110, 253, 0.25),
     3px 3px 0px rgba(13, 110, 253, 0.2),
     4px 4px 0px rgba(13, 110, 253, 0.15),
-    5px 5px 0px rgba(13, 110, 253, 0.1),
-    6px 6px 15px rgba(0, 0, 0, 0.3);
+    /* 5px 5px 0px rgba(13, 110, 253, 0.1), */
+    /* 6px 6px 15px rgba(0, 0, 0, 0.3); */
   transform: perspective(500px) rotateX(5deg);
   transform-style: preserve-3d;
 }
